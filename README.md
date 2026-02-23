@@ -1,4 +1,4 @@
-# -atividade_1_larissa_comin
+# atividade_1_larissa_comin
 
 - Objetivo: 
 O objetivo dessa atividade é reconhecer as principais tags de HTML e seus atributos, aplicando o uso correto de estrutura na criação de um site.
